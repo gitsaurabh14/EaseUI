@@ -34,7 +34,7 @@ const tooltipVariants = cva(
 );
 
 interface TooltipProps
-  extends React.HTMLAttributes<HTMLDivElement>,
+  extends Omit<React.HTMLAttributes<HTMLDivElement>, "content">,
     VariantProps<typeof tooltipVariants> {
   asChild?: boolean;
   content?: React.ReactNode;

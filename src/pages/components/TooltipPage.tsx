@@ -1,11 +1,10 @@
-import { useState } from "react";
 import ComponentDemo from "../ComponentsDemo";
 import PropsTable from "@/components/Personal/PropsTable";
 import { Button } from "@/components/Button/Button";
 import { Tooltip } from "@/components/Tooltip/Tooltip";
 
 const TooltipPage = () => {
-  const [interactiveTooltip, setInteractiveTooltip] = useState(false);
+  // const [interactiveTooltip, setInteractiveTooltip] = useState(false);
 
   const usageCode = `import { Button } from "@/components/Button/Button";
 import { Tooltip } from "@/components/Tooltip/Tooltip";
